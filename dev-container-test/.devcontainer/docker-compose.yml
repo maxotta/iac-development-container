@@ -2,9 +2,10 @@ version: "3"
 services:
   iac-dev-container:
     container_name: IaCDevContainer_test
-    build:
-      context: ../..
-      dockerfile: Dockerfile
+    # build:
+    #   context: ../..
+    #   dockerfile: Dockerfile
+    image: ghcr.io/maxotta/iac-development-container:v1.11
     volumes:
       - "iac-dev-container-data:/var/iac-dev-container-data"
       - "../..:/workspace"

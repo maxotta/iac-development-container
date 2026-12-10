@@ -51,6 +51,9 @@ RUN curl https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-4 | b
 RUN apt-get -y install groff
 RUN curl -fsSL https://awscli.amazonaws.com/v2/install.sh | bash -s -- --system
 
+# Install AWS boto3 Python library
+RUN apt-get -y install python3-boto3
+
 # Install other fancy stuff
 RUN apt-get -y install inetutils-ping
 RUN apt-get -y install apt-utils
